@@ -3,5 +3,5 @@
 * [Bosonic qiskit - github](https://github.com/C2QA/bosonic-qiskit/tree/main/tutorials)
 
 
-Applications
+#### Applications <br>
 [Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)
