@@ -4,6 +4,8 @@
 * [C2QA - Bosonic Qiskit - arxiv article](https://arxiv.org/pdf/2209.11153)
 * [Bosonic qiskit - github](https://github.com/C2QA/bosonic-qiskit/tree/main/tutorials)
 
+#### Demonstrations
+[Bloch Sphere](https://javafxpert.github.io/grok-bloch/)
 
 #### Applications <br>
 [Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)
