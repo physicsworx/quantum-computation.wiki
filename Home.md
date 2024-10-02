@@ -4,6 +4,9 @@
 * [C2QA - Bosonic Qiskit - arxiv article](https://arxiv.org/pdf/2209.11153)
 * [Bosonic qiskit - github](https://github.com/C2QA/bosonic-qiskit/tree/main/tutorials)
 
+#### References
+[Computing in physics](https://courses.physics.illinois.edu/phys498cmp/sp2022/Overview.html)<br>
+
 #### Demonstrations
 [Bloch Sphere](https://javafxpert.github.io/grok-bloch/)
 
