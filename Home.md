@@ -8,6 +8,7 @@
 [Computing in physics](https://courses.physics.illinois.edu/phys498cmp/sp2022/Overview.html)<br>
 [Quantum-Inspired Classification Algorithm](https://www.mdpi.com/2076-3417/11/23/11386)<br>
 [Experimental realization of quantum gates and Deutsch-Jozsa algorithm with trapped $Ca^+$ ions](https://quantumoptics.at/images/publications/dissertation/gulde_diss.pdf)<br>
+[JARVIS Materials Design - github](https://github.com/JARVIS-Materials-Design/jarvis-tools-notebooks?tab=readme-ov-file#qc)<br>
 
 #### Demonstrations
 [Bloch Sphere](https://javafxpert.github.io/grok-bloch/)
