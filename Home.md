@@ -14,4 +14,5 @@
 [Bloch Sphere](https://javafxpert.github.io/grok-bloch/)
 
 #### Applications <br>
-[Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)
+[Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)<br>
+[Edge Detection Quantumized: A Novel Quantum Algorithm for Image Processing](https://arxiv.org/html/2404.06889v1)<br>
