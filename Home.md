@@ -18,3 +18,4 @@
 [Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)<br>
 [Edge Detection Quantumized: A Novel Quantum Algorithm for Image Processing](https://arxiv.org/html/2404.06889v1)<br>
 [Learn quantum computing with these seven projects](https://medium.com/qiskit/learn-quantum-computing-with-these-seven-projects-7478d90d125a)<br>
+[Quantum computing for bioinformatics](https://omicstutorials.com/quantum-computing-for-bioinformatics-a-comprehensive-guide-with-practical-exercises-and-solutions/#google_vignette)<br>
