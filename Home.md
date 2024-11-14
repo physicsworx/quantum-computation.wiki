@@ -19,3 +19,4 @@
 [Edge Detection Quantumized: A Novel Quantum Algorithm for Image Processing](https://arxiv.org/html/2404.06889v1)<br>
 [Learn quantum computing with these seven projects](https://medium.com/qiskit/learn-quantum-computing-with-these-seven-projects-7478d90d125a)<br>
 [Quantum computing for bioinformatics](https://omicstutorials.com/quantum-computing-for-bioinformatics-a-comprehensive-guide-with-practical-exercises-and-solutions/#google_vignette)<br>
+[LLM from scratch](https://github.com/rasbt/LLMs-from-scratch?tab=readme-ov-file&fbclid=IwY2xjawGipA9leHRuA2FlbQIxMAABHTTKLjq5n3TZApcpsPn4L61AKJxQtl-WypT8ANPeQRKytO9w2zmakCwmuw_aem_AkzogZMYi7hpK93Kt4DBzA#bonus-material)<br>
