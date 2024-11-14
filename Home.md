@@ -20,3 +20,4 @@
 [Learn quantum computing with these seven projects](https://medium.com/qiskit/learn-quantum-computing-with-these-seven-projects-7478d90d125a)<br>
 [Quantum computing for bioinformatics](https://omicstutorials.com/quantum-computing-for-bioinformatics-a-comprehensive-guide-with-practical-exercises-and-solutions/#google_vignette)<br>
 [LLM from scratch](https://github.com/rasbt/LLMs-from-scratch?tab=readme-ov-file&fbclid=IwY2xjawGipA9leHRuA2FlbQIxMAABHTTKLjq5n3TZApcpsPn4L61AKJxQtl-WypT8ANPeQRKytO9w2zmakCwmuw_aem_AkzogZMYi7hpK93Kt4DBzA#bonus-material)<br>
+[Kolmogorov-Arnold Network for Quantum Architecture](https://link.springer.com/article/10.1140/epjqt/s40507-024-00289-z?fbclid=IwY2xjawGjWEpleHRuA2FlbQIxMAABHd6rbFl6ilUR-TyU_2L3qKEETItLPa2obYd_XBBCs1ROWV8mSOrjXB89vg_aem_aFWTBDppeItwYjhg2XfErg)<br>
