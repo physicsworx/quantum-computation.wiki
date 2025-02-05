@@ -5,6 +5,7 @@
 * [C2QA - Bosonic Qiskit - arxiv article](https://arxiv.org/pdf/2209.11153)<br>
 * [Bosonic qiskit - github](https://github.com/C2QA/bosonic-qiskit/tree/main/tutorials)<br>
 * [Qiskit Nature](https://qiskit-community.github.io/qiskit-nature/)<br>
+* [Tutorial on Tensor Networks and Quantum Computing](https://www.youtube.com/watch?v=fq3_7vBcj3g)
 
 #### References
 [Computing in physics](https://courses.physics.illinois.edu/phys498cmp/sp2022/Overview.html)<br>
