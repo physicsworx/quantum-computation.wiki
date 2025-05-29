@@ -20,6 +20,7 @@
 #### Quantum Approximate Optimization Algorithm
 [Open QAOA](https://github.com/OpenQuantumComputing/QAOA?tab=readme-ov-file)<br>
 [QAOA Portfolio Optimization](https://github.com/OpenQuantumComputing/QAOA/blob/main/examples/PortfolioOptimization/PortOpt.ipynb)<br>
+[Paper review - VQE](https://github.com/lockwo/Paper-Review)
 
 #### Applications <br>
 [Factoring Primes - towards data science](https://towardsdatascience.com/an-introduction-to-quantum-computers-and-quantum-coding-e5954f5a0415)<br>
